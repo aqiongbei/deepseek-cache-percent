@@ -1,9 +1,9 @@
 // ==UserScript==
-// @name         DeepSeek 用量页 — 缓存命中率百分比
-// @name:zh-CN   DeepSeek 用量页 — 缓存命中率百分比
-// @name:en      DeepSeek Usage — Cache Hit Rate Percentage
+// @name         DeepSeek缓存命中率百分比
+// @name:zh-CN   DeepSeek缓存命中率百分比
+// @name:en      DeepSeek Cache Hit Rate Percentage
 // @namespace    https://greasyfork.org/users/aqiongbei
-// @version      1.0.0
+// @version      1.0.1
 // @description  在 DeepSeek 开放平台用量页面 Tokens 图表 tooltip 中，为「输入（命中缓存）」和「输入（未命中缓存）」追加缓存命中率百分比，直观了解 token 缓存命中情况。
 // @description:zh-CN 在 DeepSeek 开放平台用量页面 Tokens 图表 tooltip 中，为「输入（命中缓存）」和「输入（未命中缓存）」追加缓存命中率百分比，直观了解 token 缓存命中情况。
 // @description:en Add cache hit rate percentage to the "Input (Cache hit)" and "Input (Cache miss)" items in the token chart tooltip on the DeepSeek platform usage page.
@@ -14,8 +14,9 @@
 // @grant        none
 // @run-at       document-idle
 // @license      MIT
-// @homepageURL  https://greasyfork.org/scripts/YOUR_SCRIPT_ID
-// @supportURL   https://my.feishu.cn/wiki/WX2HwZyNHilTWMkP7l1c3VVenih
+// @homepageURL  https://greasyfork.org/zh-CN/scripts/581420-deepseek-%E7%94%A8%E9%87%8F%E9%A1%B5-%E7%BC%93%E5%AD%98%E5%91%BD%E4%B8%AD%E7%8E%87%E7%99%BE%E5%88%86%E6%AF%94
+// @supportURL   https://github.com/aqiongbei/deepseek-cache-percent/issues
+// @downloadURL  https://greasyfork.org/zh-CN/scripts/581420-deepseek-%E7%94%A8%E9%87%8F%E9%A1%B5-%E7%BC%93%E5%AD%98%E5%91%BD%E4%B8%AD%E7%8E%87%E7%99%BE%E5%88%86%E6%AF%94/code/DeepSeek%20%E7%94%A8%E9%87%8F%E9%A1%B5%20%E2%80%94%20%E7%BC%93%E5%AD%98%E5%91%BD%E4%B8%AD%E7%8E%87%E7%99%BE%E5%88%86%E6%AF%94.user.js
 // ==/UserScript==
 
 /**
